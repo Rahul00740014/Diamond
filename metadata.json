@@ -1,0 +1,6 @@
+{
+  "name": "PrismVault",
+  "description": "Official gaming diamond top-up center with instant Player ID verification and seamless digital checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
